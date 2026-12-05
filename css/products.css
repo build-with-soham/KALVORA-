@@ -17,7 +17,7 @@
   padding: 4px 12px;
   background: var(--ink);
   color: var(--paper);
-  font-size: .7rem;
+  font-size: .74rem;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
@@ -46,7 +46,12 @@
 .card:hover .quick-add, .quick-add:focus-visible { opacity: 1; transform: none; pointer-events: auto; }
 .quick-add:hover { background: var(--cocoa); }
 .quick-add.done { background: var(--stone); }
-@media (hover: none) { .quick-add { opacity: 1; transform: none; pointer-events: auto; } }
+/* touch screens have no hover, so the button is always there: a small round + in the corner */
+@media (hover: none) {
+  .quick-add { opacity: 1; transform: none; pointer-events: auto; left: auto; right: 10px; bottom: 10px; width: 42px; height: 42px; padding: 0; border-radius: 50%; font-size: 0; }
+  .quick-add::before { content: "+"; font-size: 1.5rem; line-height: 42px; letter-spacing: 0; }
+  .quick-add.done::before { content: "\2713"; font-size: 1.1rem; }
+}
 
 .card { display: flex; flex-direction: column; }
 .card-body { display: flex; flex-direction: column; gap: 6px; padding-top: 14px; flex: 1; }
@@ -110,8 +115,8 @@
 .qty button { width: 44px; height: 44px; background: none; border: 0; font-size: 1.2rem; transition: background .2s; }
 .qty button:hover { background: var(--cream); }
 .qty span { min-width: 44px; text-align: center; font-weight: 500; }
-.qty.small button { width: 34px; height: 34px; }
-.qty.small span { min-width: 34px; }
+.qty.small button { width: 40px; height: 40px; }
+.qty.small span { min-width: 36px; }
 .spec { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
 .spec li { padding: 7px 0 7px 22px; position: relative; color: #4b443d; font-size: .94rem; }
 .spec li::before { content: ""; position: absolute; left: 0; top: 17px; width: 10px; height: 1px; background: var(--ink); }

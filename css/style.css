@@ -336,9 +336,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   position: absolute; inset: 0;
   background: radial-gradient(ellipse 60% 55% at 50% 60%, rgba(176, 130, 92, .45), transparent 70%);
 }
-.tile-label { position: absolute; left: 18px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; line-height: 1.2; }
+.tile::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(22, 20, 19, .72), rgba(22, 20, 19, 0) 48%); pointer-events: none; }
+.tile-label { position: absolute; left: 18px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; line-height: 1.2; color: var(--paper); }
 .tile-label b { font-family: var(--serif); font-weight: 500; font-size: 1.7rem; }
-.tile-label em { font-style: normal; font-size: .82rem; color: var(--stone); }
+.tile-label em { font-style: normal; font-size: .82rem; color: var(--sand); }
 .tile-tops .tile-label { color: var(--paper); left: 26px; bottom: 24px; }
 .tile-tops .tile-label b { font-size: 2.4rem; }
 .tile-tops .tile-label em { color: var(--sand); }

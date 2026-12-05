@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#d8c9b2"/><stop offset="1" stop-color="#bfae95"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
+<linearGradient id="shx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset=".25" stop-color="#000" stop-opacity="0"/><stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<ellipse cx="400" cy="900" rx="230" ry="22" fill="#000" opacity=".22" filter="url(#blur)"/>
+<path d="M262 232 L340 208 L400 270 L460 208 L538 232 L702 640 L620 682 L560 480 L560 840 L240 840 L240 480 L180 682 L98 640 Z" fill="#e8dfcd" /><path d="M262 232 L340 208 L400 270 L460 208 L538 232 L702 640 L620 682 L560 480 L560 840 L240 840 L240 480 L180 682 L98 640 Z" fill="url(#sh)"/><path d="M262 232 L340 208 L400 270 L460 208 L538 232 L702 640 L620 682 L560 480 L560 840 L240 840 L240 480 L180 682 L98 640 Z" fill="url(#shx)"/><path d="M340 208 L400 270 L358 350 L314 246Z M460 208 L400 270 L442 350 L486 246Z" fill="#d6cbb6"/><path d="M400 290 V840" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M98 640 L180 682 L166 726 L84 684Z M702 640 L620 682 L634 726 L716 684Z" fill="#d6cbb6"/><circle cx="400" cy="360" r="7" fill="#8a7a64" opacity=".9"/><circle cx="400" cy="470" r="7" fill="#8a7a64" opacity=".9"/><circle cx="400" cy="580" r="7" fill="#8a7a64" opacity=".9"/><circle cx="400" cy="690" r="7" fill="#8a7a64" opacity=".9"/><circle cx="400" cy="790" r="7" fill="#8a7a64" opacity=".9"/><path d="M450 430 H520 V520 L485 540 L450 520Z" fill="none" stroke="#000" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M240 480 Q250 650 240 830" fill="none" stroke="#000" stroke-opacity="0.1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
